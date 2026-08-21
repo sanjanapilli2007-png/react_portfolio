@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router-dom';
-import { projectsData } from '../data/projects';
+import { projectsData } from '../Data/Projects';
 import './ProjectDetails.css';
 
 function ProjectDetails() {

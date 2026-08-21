@@ -1,4 +1,4 @@
-import { projectsData } from '../data/projects';
+import { projectsData } from '../Data/Projects';
 import ProjectCard from '../components/ProjectCard/ProjectCard';
 import Hero from '../components/Hero/Hero';
 import AboutSection from '../components/AboutSection/AboutSection';
