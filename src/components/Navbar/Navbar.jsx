@@ -1,4 +1,4 @@
-mport React from 'react'
+import React from 'react'
 import { useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import './Navbar.css'
@@ -8,7 +8,7 @@ function Navbar({ theme, toggleTheme }) {
     return (
         <header className="site-header">
             <nav className="navbar">
-                <div className="logo">SD</div>
+                <div className="logo">PS</div>
                 
                 <ul className={isMenuOpen ? "nav-links open" : "nav-links"}>
                     <li>
