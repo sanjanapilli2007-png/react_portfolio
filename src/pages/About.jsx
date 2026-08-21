@@ -1,7 +1,7 @@
 import AboutSection from '../components/AboutSection/AboutSection';
 import GitHubStats from '../components/GitHubStats/GitHubStats';
 import SkillCard from '../components/SkillCard/SkillCard';
-import { SKILLS } from '../data/projects';
+import { SKILLS } from '../Data/Projects';
 
 
 function About() {
