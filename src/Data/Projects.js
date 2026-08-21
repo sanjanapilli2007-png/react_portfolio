@@ -9,8 +9,8 @@ longDesc: 'A fully responsive weather application that shows current conditions 
 tech: ['React', 'API'],
 category: 'web',
 featured: true,
-liveUrl: '#',
-githubUrl: '#'
+liveUrl: 'https://pilli-sanjana-portfolio.netlify.app/',
+githubUrl: 'https://github.com/sanjanapilli2007-png/react_portfolio/'
 },
 {
 id: 2,
